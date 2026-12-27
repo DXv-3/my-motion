@@ -1,0 +1,8 @@
+name: Notebook 1
+language: python
+id: 5de45bce-23dd-4325-8698-48adf1eaf3a0
+primary_branch_id: dcfae37c-e97d-4c59-b1a4-48942f83c83e
+branches:
+  - id: dcfae37c-e97d-4c59-b1a4-48942f83c83e
+    name: main
+    cells: []
